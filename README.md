@@ -1,0 +1,1 @@
+# gamOS-selctor-iso
